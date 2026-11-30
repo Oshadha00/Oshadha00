@@ -79,7 +79,7 @@ I'm a Statistics undergraduate at the **University of Ruhuna** who enjoys turnin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Oshadha00/Telcom_Churn_Prediction_Model">Telco Customer Churn Prediction</a></h3>
+      <h3><a href="https://github.com/Oshadha00/Telco_Churn_Prediction_Model">Telco Customer Churn Prediction</a></h3>
       <p>
         Predicts which telecom customers are likely to leave, using the IBM Telco dataset (7,043 customers, ~26% churn).
         Compares logistic regression, random forest and XGBoost, and handles class imbalance with class weights and SMOTE.
@@ -96,7 +96,7 @@ I'm a Statistics undergraduate at the **University of Ruhuna** who enjoys turnin
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Oshadha00/Rossman_Sales_Prediction_Model">Rossmann Store Sales Forecasting</a></h3>
+      <h3><a href="https://github.com/Oshadha00/Rossmann_Sales_Prediction_Model">Rossmann Store Sales Forecasting</a></h3>
       <p>
         Forecasts daily sales for 1,115 Rossmann stores (Kaggle). Covers merging store metadata, feature engineering for
         promotions, competition and seasonality, and a time-based validation split scored with RMSPE.
