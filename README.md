@@ -8,8 +8,10 @@
 ### Statistics Undergraduate &nbsp;·&nbsp; Aspiring Data Scientist &nbsp;·&nbsp; Machine Learning & Analytics
 
 <p>
+  <a href="https://www.linkedin.com/in/oshadha-balasooriya"><img src="https://img.shields.io/badge/LinkedIn-oshadha--balasooriya-1F6FEB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Oshadha00"><img src="https://img.shields.io/badge/GitHub-Oshadha00-1F6FEB?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:oshadha789@gmail.com"><img src="https://img.shields.io/badge/Email-oshadha789%40gmail.com-1F6FEB?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/oshadha_bale"><img src="https://img.shields.io/badge/Instagram-oshadha__bale-1F6FEB?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 </div>
@@ -173,7 +175,9 @@ I'm a Statistics undergraduate at the **University of Ruhuna** who enjoys turnin
 
 ## Connect
 
+**LinkedIn:** [linkedin.com/in/oshadha-balasooriya](https://www.linkedin.com/in/oshadha-balasooriya) &nbsp;·&nbsp;
 **Email:** [oshadha789@gmail.com](mailto:oshadha789@gmail.com) &nbsp;·&nbsp;
+**Instagram:** [@oshadha_bale](https://www.instagram.com/oshadha_bale) &nbsp;·&nbsp;
 **Location:** Sri Lanka
 
 <div align="center">
